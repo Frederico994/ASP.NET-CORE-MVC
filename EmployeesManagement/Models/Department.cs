@@ -9,7 +9,7 @@ public class Department
     [StringLength(100, MinimumLength = 3)]
     public string Nome { get; set; } = string.Empty;
     
-    public string Localização{ get; set; } = string.Empty
+    public string Localizacao{ get; set; } = string.Empty;
     
     public bool Ativo { get; set; } = False;
   }
