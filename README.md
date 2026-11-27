@@ -8,3 +8,7 @@ dotnet run
 
 # corre e atualiza automático sem precisar de parar de correr para atulizar
 dotnet watch run 
+
+# Fazer a Imigração
+dotnet ef migrations add CriarTabelaDepartment
+dotnet ef database update
