@@ -8,5 +8,6 @@ public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : ba
 {
 }
 public DbSet<Employee> Employees { get; set; }
+public DbSet<Department> Departments { get; set; }
 }
 }
