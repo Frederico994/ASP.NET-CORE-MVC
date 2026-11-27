@@ -11,6 +11,6 @@ public class Department
     
     public string Localização{ get; set; } = string.Empty
     
-    public bool Ativo { get; set; }
+    public bool Ativo { get; set; } = True;
   }
 }
